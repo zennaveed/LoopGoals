@@ -1,0 +1,1588 @@
+{
+ "squads": [
+  {
+   "team_id": "real-madrid",
+   "team": "Real Madrid",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Real Madrid GK1",
+     "pos": "GK",
+     "rating": 77
+    },
+    {
+     "name": "Real Madrid GK2",
+     "pos": "GK",
+     "rating": 81
+    },
+    {
+     "name": "Real Madrid GK3",
+     "pos": "GK",
+     "rating": 80
+    },
+    {
+     "name": "Real Madrid DEF4",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Real Madrid DEF5",
+     "pos": "DEF",
+     "rating": 69
+    },
+    {
+     "name": "Real Madrid DEF6",
+     "pos": "DEF",
+     "rating": 72
+    },
+    {
+     "name": "Real Madrid DEF7",
+     "pos": "DEF",
+     "rating": 69
+    },
+    {
+     "name": "Real Madrid DEF8",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Real Madrid DEF9",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Real Madrid DEF10",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Real Madrid DEF11",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Real Madrid MID12",
+     "pos": "MID",
+     "rating": 78
+    },
+    {
+     "name": "Real Madrid MID13",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Real Madrid MID14",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Real Madrid MID15",
+     "pos": "MID",
+     "rating": 71
+    },
+    {
+     "name": "Real Madrid MID16",
+     "pos": "MID",
+     "rating": 69
+    },
+    {
+     "name": "Real Madrid MID17",
+     "pos": "MID",
+     "rating": 75
+    },
+    {
+     "name": "Real Madrid MID18",
+     "pos": "MID",
+     "rating": 68
+    },
+    {
+     "name": "Real Madrid MID19",
+     "pos": "MID",
+     "rating": 82
+    },
+    {
+     "name": "Real Madrid FWD20",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Real Madrid FWD21",
+     "pos": "FWD",
+     "rating": 74
+    },
+    {
+     "name": "Real Madrid FWD22",
+     "pos": "FWD",
+     "rating": 74
+    },
+    {
+     "name": "Real Madrid FWD23",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Real Madrid FWD24",
+     "pos": "FWD",
+     "rating": 80
+    },
+    {
+     "name": "Real Madrid FWD25",
+     "pos": "FWD",
+     "rating": 80
+    }
+   ]
+  },
+  {
+   "team_id": "manchester-city",
+   "team": "Manchester City",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Manchester City GK1",
+     "pos": "GK",
+     "rating": 77
+    },
+    {
+     "name": "Manchester City GK2",
+     "pos": "GK",
+     "rating": 73
+    },
+    {
+     "name": "Manchester City GK3",
+     "pos": "GK",
+     "rating": 70
+    },
+    {
+     "name": "Manchester City DEF4",
+     "pos": "DEF",
+     "rating": 77
+    },
+    {
+     "name": "Manchester City DEF5",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "Manchester City DEF6",
+     "pos": "DEF",
+     "rating": 69
+    },
+    {
+     "name": "Manchester City DEF7",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Manchester City DEF8",
+     "pos": "DEF",
+     "rating": 67
+    },
+    {
+     "name": "Manchester City DEF9",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Manchester City DEF10",
+     "pos": "DEF",
+     "rating": 71
+    },
+    {
+     "name": "Manchester City DEF11",
+     "pos": "DEF",
+     "rating": 66
+    },
+    {
+     "name": "Manchester City MID12",
+     "pos": "MID",
+     "rating": 66
+    },
+    {
+     "name": "Manchester City MID13",
+     "pos": "MID",
+     "rating": 66
+    },
+    {
+     "name": "Manchester City MID14",
+     "pos": "MID",
+     "rating": 76
+    },
+    {
+     "name": "Manchester City MID15",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Manchester City MID16",
+     "pos": "MID",
+     "rating": 66
+    },
+    {
+     "name": "Manchester City MID17",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Manchester City MID18",
+     "pos": "MID",
+     "rating": 72
+    },
+    {
+     "name": "Manchester City MID19",
+     "pos": "MID",
+     "rating": 76
+    },
+    {
+     "name": "Manchester City FWD20",
+     "pos": "FWD",
+     "rating": 69
+    },
+    {
+     "name": "Manchester City FWD21",
+     "pos": "FWD",
+     "rating": 72
+    },
+    {
+     "name": "Manchester City FWD22",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Manchester City FWD23",
+     "pos": "FWD",
+     "rating": 66
+    },
+    {
+     "name": "Manchester City FWD24",
+     "pos": "FWD",
+     "rating": 74
+    },
+    {
+     "name": "Manchester City FWD25",
+     "pos": "FWD",
+     "rating": 69
+    }
+   ]
+  },
+  {
+   "team_id": "bayern",
+   "team": "Bayern",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Bayern GK1",
+     "pos": "GK",
+     "rating": 85
+    },
+    {
+     "name": "Bayern GK2",
+     "pos": "GK",
+     "rating": 85
+    },
+    {
+     "name": "Bayern GK3",
+     "pos": "GK",
+     "rating": 86
+    },
+    {
+     "name": "Bayern DEF4",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Bayern DEF5",
+     "pos": "DEF",
+     "rating": 83
+    },
+    {
+     "name": "Bayern DEF6",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Bayern DEF7",
+     "pos": "DEF",
+     "rating": 88
+    },
+    {
+     "name": "Bayern DEF8",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Bayern DEF9",
+     "pos": "DEF",
+     "rating": 90
+    },
+    {
+     "name": "Bayern DEF10",
+     "pos": "DEF",
+     "rating": 85
+    },
+    {
+     "name": "Bayern DEF11",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Bayern MID12",
+     "pos": "MID",
+     "rating": 92
+    },
+    {
+     "name": "Bayern MID13",
+     "pos": "MID",
+     "rating": 78
+    },
+    {
+     "name": "Bayern MID14",
+     "pos": "MID",
+     "rating": 84
+    },
+    {
+     "name": "Bayern MID15",
+     "pos": "MID",
+     "rating": 91
+    },
+    {
+     "name": "Bayern MID16",
+     "pos": "MID",
+     "rating": 92
+    },
+    {
+     "name": "Bayern MID17",
+     "pos": "MID",
+     "rating": 86
+    },
+    {
+     "name": "Bayern MID18",
+     "pos": "MID",
+     "rating": 92
+    },
+    {
+     "name": "Bayern MID19",
+     "pos": "MID",
+     "rating": 88
+    },
+    {
+     "name": "Bayern FWD20",
+     "pos": "FWD",
+     "rating": 79
+    },
+    {
+     "name": "Bayern FWD21",
+     "pos": "FWD",
+     "rating": 80
+    },
+    {
+     "name": "Bayern FWD22",
+     "pos": "FWD",
+     "rating": 88
+    },
+    {
+     "name": "Bayern FWD23",
+     "pos": "FWD",
+     "rating": 89
+    },
+    {
+     "name": "Bayern FWD24",
+     "pos": "FWD",
+     "rating": 91
+    },
+    {
+     "name": "Bayern FWD25",
+     "pos": "FWD",
+     "rating": 82
+    }
+   ]
+  },
+  {
+   "team_id": "psg",
+   "team": "PSG",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "PSG GK1",
+     "pos": "GK",
+     "rating": 78
+    },
+    {
+     "name": "PSG GK2",
+     "pos": "GK",
+     "rating": 72
+    },
+    {
+     "name": "PSG GK3",
+     "pos": "GK",
+     "rating": 81
+    },
+    {
+     "name": "PSG DEF4",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "PSG DEF5",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "PSG DEF6",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "PSG DEF7",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "PSG DEF8",
+     "pos": "DEF",
+     "rating": 73
+    },
+    {
+     "name": "PSG DEF9",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "PSG DEF10",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "PSG DEF11",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "PSG MID12",
+     "pos": "MID",
+     "rating": 77
+    },
+    {
+     "name": "PSG MID13",
+     "pos": "MID",
+     "rating": 70
+    },
+    {
+     "name": "PSG MID14",
+     "pos": "MID",
+     "rating": 71
+    },
+    {
+     "name": "PSG MID15",
+     "pos": "MID",
+     "rating": 71
+    },
+    {
+     "name": "PSG MID16",
+     "pos": "MID",
+     "rating": 76
+    },
+    {
+     "name": "PSG MID17",
+     "pos": "MID",
+     "rating": 81
+    },
+    {
+     "name": "PSG MID18",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "PSG MID19",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "PSG FWD20",
+     "pos": "FWD",
+     "rating": 75
+    },
+    {
+     "name": "PSG FWD21",
+     "pos": "FWD",
+     "rating": 73
+    },
+    {
+     "name": "PSG FWD22",
+     "pos": "FWD",
+     "rating": 76
+    },
+    {
+     "name": "PSG FWD23",
+     "pos": "FWD",
+     "rating": 80
+    },
+    {
+     "name": "PSG FWD24",
+     "pos": "FWD",
+     "rating": 67
+    },
+    {
+     "name": "PSG FWD25",
+     "pos": "FWD",
+     "rating": 74
+    }
+   ]
+  },
+  {
+   "team_id": "barcelona",
+   "team": "Barcelona",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Barcelona GK1",
+     "pos": "GK",
+     "rating": 80
+    },
+    {
+     "name": "Barcelona GK2",
+     "pos": "GK",
+     "rating": 81
+    },
+    {
+     "name": "Barcelona GK3",
+     "pos": "GK",
+     "rating": 75
+    },
+    {
+     "name": "Barcelona DEF4",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Barcelona DEF5",
+     "pos": "DEF",
+     "rating": 79
+    },
+    {
+     "name": "Barcelona DEF6",
+     "pos": "DEF",
+     "rating": 71
+    },
+    {
+     "name": "Barcelona DEF7",
+     "pos": "DEF",
+     "rating": 74
+    },
+    {
+     "name": "Barcelona DEF8",
+     "pos": "DEF",
+     "rating": 77
+    },
+    {
+     "name": "Barcelona DEF9",
+     "pos": "DEF",
+     "rating": 83
+    },
+    {
+     "name": "Barcelona DEF10",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Barcelona DEF11",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Barcelona MID12",
+     "pos": "MID",
+     "rating": 79
+    },
+    {
+     "name": "Barcelona MID13",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Barcelona MID14",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Barcelona MID15",
+     "pos": "MID",
+     "rating": 70
+    },
+    {
+     "name": "Barcelona MID16",
+     "pos": "MID",
+     "rating": 76
+    },
+    {
+     "name": "Barcelona MID17",
+     "pos": "MID",
+     "rating": 79
+    },
+    {
+     "name": "Barcelona MID18",
+     "pos": "MID",
+     "rating": 77
+    },
+    {
+     "name": "Barcelona MID19",
+     "pos": "MID",
+     "rating": 70
+    },
+    {
+     "name": "Barcelona FWD20",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Barcelona FWD21",
+     "pos": "FWD",
+     "rating": 71
+    },
+    {
+     "name": "Barcelona FWD22",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Barcelona FWD23",
+     "pos": "FWD",
+     "rating": 82
+    },
+    {
+     "name": "Barcelona FWD24",
+     "pos": "FWD",
+     "rating": 75
+    },
+    {
+     "name": "Barcelona FWD25",
+     "pos": "FWD",
+     "rating": 74
+    }
+   ]
+  },
+  {
+   "team_id": "liverpool",
+   "team": "Liverpool",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Liverpool GK1",
+     "pos": "GK",
+     "rating": 84
+    },
+    {
+     "name": "Liverpool GK2",
+     "pos": "GK",
+     "rating": 73
+    },
+    {
+     "name": "Liverpool GK3",
+     "pos": "GK",
+     "rating": 80
+    },
+    {
+     "name": "Liverpool DEF4",
+     "pos": "DEF",
+     "rating": 73
+    },
+    {
+     "name": "Liverpool DEF5",
+     "pos": "DEF",
+     "rating": 77
+    },
+    {
+     "name": "Liverpool DEF6",
+     "pos": "DEF",
+     "rating": 84
+    },
+    {
+     "name": "Liverpool DEF7",
+     "pos": "DEF",
+     "rating": 86
+    },
+    {
+     "name": "Liverpool DEF8",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Liverpool DEF9",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Liverpool DEF10",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Liverpool DEF11",
+     "pos": "DEF",
+     "rating": 79
+    },
+    {
+     "name": "Liverpool MID12",
+     "pos": "MID",
+     "rating": 83
+    },
+    {
+     "name": "Liverpool MID13",
+     "pos": "MID",
+     "rating": 75
+    },
+    {
+     "name": "Liverpool MID14",
+     "pos": "MID",
+     "rating": 75
+    },
+    {
+     "name": "Liverpool MID15",
+     "pos": "MID",
+     "rating": 81
+    },
+    {
+     "name": "Liverpool MID16",
+     "pos": "MID",
+     "rating": 76
+    },
+    {
+     "name": "Liverpool MID17",
+     "pos": "MID",
+     "rating": 73
+    },
+    {
+     "name": "Liverpool MID18",
+     "pos": "MID",
+     "rating": 85
+    },
+    {
+     "name": "Liverpool MID19",
+     "pos": "MID",
+     "rating": 76
+    },
+    {
+     "name": "Liverpool FWD20",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Liverpool FWD21",
+     "pos": "FWD",
+     "rating": 87
+    },
+    {
+     "name": "Liverpool FWD22",
+     "pos": "FWD",
+     "rating": 86
+    },
+    {
+     "name": "Liverpool FWD23",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Liverpool FWD24",
+     "pos": "FWD",
+     "rating": 76
+    },
+    {
+     "name": "Liverpool FWD25",
+     "pos": "FWD",
+     "rating": 79
+    }
+   ]
+  },
+  {
+   "team_id": "inter",
+   "team": "Inter",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Inter GK1",
+     "pos": "GK",
+     "rating": 79
+    },
+    {
+     "name": "Inter GK2",
+     "pos": "GK",
+     "rating": 87
+    },
+    {
+     "name": "Inter GK3",
+     "pos": "GK",
+     "rating": 83
+    },
+    {
+     "name": "Inter DEF4",
+     "pos": "DEF",
+     "rating": 79
+    },
+    {
+     "name": "Inter DEF5",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Inter DEF6",
+     "pos": "DEF",
+     "rating": 88
+    },
+    {
+     "name": "Inter DEF7",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "Inter DEF8",
+     "pos": "DEF",
+     "rating": 84
+    },
+    {
+     "name": "Inter DEF9",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Inter DEF10",
+     "pos": "DEF",
+     "rating": 83
+    },
+    {
+     "name": "Inter DEF11",
+     "pos": "DEF",
+     "rating": 85
+    },
+    {
+     "name": "Inter MID12",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Inter MID13",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Inter MID14",
+     "pos": "MID",
+     "rating": 86
+    },
+    {
+     "name": "Inter MID15",
+     "pos": "MID",
+     "rating": 87
+    },
+    {
+     "name": "Inter MID16",
+     "pos": "MID",
+     "rating": 87
+    },
+    {
+     "name": "Inter MID17",
+     "pos": "MID",
+     "rating": 88
+    },
+    {
+     "name": "Inter MID18",
+     "pos": "MID",
+     "rating": 85
+    },
+    {
+     "name": "Inter MID19",
+     "pos": "MID",
+     "rating": 82
+    },
+    {
+     "name": "Inter FWD20",
+     "pos": "FWD",
+     "rating": 86
+    },
+    {
+     "name": "Inter FWD21",
+     "pos": "FWD",
+     "rating": 76
+    },
+    {
+     "name": "Inter FWD22",
+     "pos": "FWD",
+     "rating": 82
+    },
+    {
+     "name": "Inter FWD23",
+     "pos": "FWD",
+     "rating": 86
+    },
+    {
+     "name": "Inter FWD24",
+     "pos": "FWD",
+     "rating": 82
+    },
+    {
+     "name": "Inter FWD25",
+     "pos": "FWD",
+     "rating": 77
+    }
+   ]
+  },
+  {
+   "team_id": "arsenal",
+   "team": "Arsenal",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Arsenal GK1",
+     "pos": "GK",
+     "rating": 72
+    },
+    {
+     "name": "Arsenal GK2",
+     "pos": "GK",
+     "rating": 79
+    },
+    {
+     "name": "Arsenal GK3",
+     "pos": "GK",
+     "rating": 85
+    },
+    {
+     "name": "Arsenal DEF4",
+     "pos": "DEF",
+     "rating": 77
+    },
+    {
+     "name": "Arsenal DEF5",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Arsenal DEF6",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Arsenal DEF7",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Arsenal DEF8",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Arsenal DEF9",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "Arsenal DEF10",
+     "pos": "DEF",
+     "rating": 79
+    },
+    {
+     "name": "Arsenal DEF11",
+     "pos": "DEF",
+     "rating": 85
+    },
+    {
+     "name": "Arsenal MID12",
+     "pos": "MID",
+     "rating": 77
+    },
+    {
+     "name": "Arsenal MID13",
+     "pos": "MID",
+     "rating": 78
+    },
+    {
+     "name": "Arsenal MID14",
+     "pos": "MID",
+     "rating": 77
+    },
+    {
+     "name": "Arsenal MID15",
+     "pos": "MID",
+     "rating": 72
+    },
+    {
+     "name": "Arsenal MID16",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Arsenal MID17",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Arsenal MID18",
+     "pos": "MID",
+     "rating": 81
+    },
+    {
+     "name": "Arsenal MID19",
+     "pos": "MID",
+     "rating": 84
+    },
+    {
+     "name": "Arsenal FWD20",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Arsenal FWD21",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Arsenal FWD22",
+     "pos": "FWD",
+     "rating": 79
+    },
+    {
+     "name": "Arsenal FWD23",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Arsenal FWD24",
+     "pos": "FWD",
+     "rating": 72
+    },
+    {
+     "name": "Arsenal FWD25",
+     "pos": "FWD",
+     "rating": 84
+    }
+   ]
+  },
+  {
+   "team_id": "dortmund",
+   "team": "Dortmund",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Dortmund GK1",
+     "pos": "GK",
+     "rating": 79
+    },
+    {
+     "name": "Dortmund GK2",
+     "pos": "GK",
+     "rating": 71
+    },
+    {
+     "name": "Dortmund GK3",
+     "pos": "GK",
+     "rating": 77
+    },
+    {
+     "name": "Dortmund DEF4",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "Dortmund DEF5",
+     "pos": "DEF",
+     "rating": 71
+    },
+    {
+     "name": "Dortmund DEF6",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Dortmund DEF7",
+     "pos": "DEF",
+     "rating": 70
+    },
+    {
+     "name": "Dortmund DEF8",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Dortmund DEF9",
+     "pos": "DEF",
+     "rating": 77
+    },
+    {
+     "name": "Dortmund DEF10",
+     "pos": "DEF",
+     "rating": 81
+    },
+    {
+     "name": "Dortmund DEF11",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Dortmund MID12",
+     "pos": "MID",
+     "rating": 82
+    },
+    {
+     "name": "Dortmund MID13",
+     "pos": "MID",
+     "rating": 83
+    },
+    {
+     "name": "Dortmund MID14",
+     "pos": "MID",
+     "rating": 73
+    },
+    {
+     "name": "Dortmund MID15",
+     "pos": "MID",
+     "rating": 69
+    },
+    {
+     "name": "Dortmund MID16",
+     "pos": "MID",
+     "rating": 82
+    },
+    {
+     "name": "Dortmund MID17",
+     "pos": "MID",
+     "rating": 79
+    },
+    {
+     "name": "Dortmund MID18",
+     "pos": "MID",
+     "rating": 70
+    },
+    {
+     "name": "Dortmund MID19",
+     "pos": "MID",
+     "rating": 70
+    },
+    {
+     "name": "Dortmund FWD20",
+     "pos": "FWD",
+     "rating": 82
+    },
+    {
+     "name": "Dortmund FWD21",
+     "pos": "FWD",
+     "rating": 69
+    },
+    {
+     "name": "Dortmund FWD22",
+     "pos": "FWD",
+     "rating": 76
+    },
+    {
+     "name": "Dortmund FWD23",
+     "pos": "FWD",
+     "rating": 69
+    },
+    {
+     "name": "Dortmund FWD24",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Dortmund FWD25",
+     "pos": "FWD",
+     "rating": 81
+    }
+   ]
+  },
+  {
+   "team_id": "atletico-madrid",
+   "team": "Atletico Madrid",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Atletico Madrid GK1",
+     "pos": "GK",
+     "rating": 73
+    },
+    {
+     "name": "Atletico Madrid GK2",
+     "pos": "GK",
+     "rating": 74
+    },
+    {
+     "name": "Atletico Madrid GK3",
+     "pos": "GK",
+     "rating": 71
+    },
+    {
+     "name": "Atletico Madrid DEF4",
+     "pos": "DEF",
+     "rating": 82
+    },
+    {
+     "name": "Atletico Madrid DEF5",
+     "pos": "DEF",
+     "rating": 79
+    },
+    {
+     "name": "Atletico Madrid DEF6",
+     "pos": "DEF",
+     "rating": 72
+    },
+    {
+     "name": "Atletico Madrid DEF7",
+     "pos": "DEF",
+     "rating": 75
+    },
+    {
+     "name": "Atletico Madrid DEF8",
+     "pos": "DEF",
+     "rating": 74
+    },
+    {
+     "name": "Atletico Madrid DEF9",
+     "pos": "DEF",
+     "rating": 71
+    },
+    {
+     "name": "Atletico Madrid DEF10",
+     "pos": "DEF",
+     "rating": 72
+    },
+    {
+     "name": "Atletico Madrid DEF11",
+     "pos": "DEF",
+     "rating": 72
+    },
+    {
+     "name": "Atletico Madrid MID12",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Atletico Madrid MID13",
+     "pos": "MID",
+     "rating": 78
+    },
+    {
+     "name": "Atletico Madrid MID14",
+     "pos": "MID",
+     "rating": 72
+    },
+    {
+     "name": "Atletico Madrid MID15",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Atletico Madrid MID16",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Atletico Madrid MID17",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Atletico Madrid MID18",
+     "pos": "MID",
+     "rating": 81
+    },
+    {
+     "name": "Atletico Madrid MID19",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Atletico Madrid FWD20",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Atletico Madrid FWD21",
+     "pos": "FWD",
+     "rating": 81
+    },
+    {
+     "name": "Atletico Madrid FWD22",
+     "pos": "FWD",
+     "rating": 75
+    },
+    {
+     "name": "Atletico Madrid FWD23",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Atletico Madrid FWD24",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Atletico Madrid FWD25",
+     "pos": "FWD",
+     "rating": 71
+    }
+   ]
+  },
+  {
+   "team_id": "juventus",
+   "team": "Juventus",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Juventus GK1",
+     "pos": "GK",
+     "rating": 70
+    },
+    {
+     "name": "Juventus GK2",
+     "pos": "GK",
+     "rating": 72
+    },
+    {
+     "name": "Juventus GK3",
+     "pos": "GK",
+     "rating": 71
+    },
+    {
+     "name": "Juventus DEF4",
+     "pos": "DEF",
+     "rating": 72
+    },
+    {
+     "name": "Juventus DEF5",
+     "pos": "DEF",
+     "rating": 78
+    },
+    {
+     "name": "Juventus DEF6",
+     "pos": "DEF",
+     "rating": 69
+    },
+    {
+     "name": "Juventus DEF7",
+     "pos": "DEF",
+     "rating": 70
+    },
+    {
+     "name": "Juventus DEF8",
+     "pos": "DEF",
+     "rating": 67
+    },
+    {
+     "name": "Juventus DEF9",
+     "pos": "DEF",
+     "rating": 70
+    },
+    {
+     "name": "Juventus DEF10",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Juventus DEF11",
+     "pos": "DEF",
+     "rating": 77
+    },
+    {
+     "name": "Juventus MID12",
+     "pos": "MID",
+     "rating": 74
+    },
+    {
+     "name": "Juventus MID13",
+     "pos": "MID",
+     "rating": 69
+    },
+    {
+     "name": "Juventus MID14",
+     "pos": "MID",
+     "rating": 75
+    },
+    {
+     "name": "Juventus MID15",
+     "pos": "MID",
+     "rating": 72
+    },
+    {
+     "name": "Juventus MID16",
+     "pos": "MID",
+     "rating": 79
+    },
+    {
+     "name": "Juventus MID17",
+     "pos": "MID",
+     "rating": 66
+    },
+    {
+     "name": "Juventus MID18",
+     "pos": "MID",
+     "rating": 69
+    },
+    {
+     "name": "Juventus MID19",
+     "pos": "MID",
+     "rating": 66
+    },
+    {
+     "name": "Juventus FWD20",
+     "pos": "FWD",
+     "rating": 72
+    },
+    {
+     "name": "Juventus FWD21",
+     "pos": "FWD",
+     "rating": 68
+    },
+    {
+     "name": "Juventus FWD22",
+     "pos": "FWD",
+     "rating": 66
+    },
+    {
+     "name": "Juventus FWD23",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Juventus FWD24",
+     "pos": "FWD",
+     "rating": 68
+    },
+    {
+     "name": "Juventus FWD25",
+     "pos": "FWD",
+     "rating": 73
+    }
+   ]
+  },
+  {
+   "team_id": "benfica",
+   "team": "Benfica",
+   "season": "PLACEHOLDER",
+   "players": [
+    {
+     "name": "Benfica GK1",
+     "pos": "GK",
+     "rating": 85
+    },
+    {
+     "name": "Benfica GK2",
+     "pos": "GK",
+     "rating": 87
+    },
+    {
+     "name": "Benfica GK3",
+     "pos": "GK",
+     "rating": 83
+    },
+    {
+     "name": "Benfica DEF4",
+     "pos": "DEF",
+     "rating": 85
+    },
+    {
+     "name": "Benfica DEF5",
+     "pos": "DEF",
+     "rating": 90
+    },
+    {
+     "name": "Benfica DEF6",
+     "pos": "DEF",
+     "rating": 80
+    },
+    {
+     "name": "Benfica DEF7",
+     "pos": "DEF",
+     "rating": 87
+    },
+    {
+     "name": "Benfica DEF8",
+     "pos": "DEF",
+     "rating": 89
+    },
+    {
+     "name": "Benfica DEF9",
+     "pos": "DEF",
+     "rating": 88
+    },
+    {
+     "name": "Benfica DEF10",
+     "pos": "DEF",
+     "rating": 85
+    },
+    {
+     "name": "Benfica DEF11",
+     "pos": "DEF",
+     "rating": 84
+    },
+    {
+     "name": "Benfica MID12",
+     "pos": "MID",
+     "rating": 80
+    },
+    {
+     "name": "Benfica MID13",
+     "pos": "MID",
+     "rating": 85
+    },
+    {
+     "name": "Benfica MID14",
+     "pos": "MID",
+     "rating": 87
+    },
+    {
+     "name": "Benfica MID15",
+     "pos": "MID",
+     "rating": 77
+    },
+    {
+     "name": "Benfica MID16",
+     "pos": "MID",
+     "rating": 83
+    },
+    {
+     "name": "Benfica MID17",
+     "pos": "MID",
+     "rating": 87
+    },
+    {
+     "name": "Benfica MID18",
+     "pos": "MID",
+     "rating": 86
+    },
+    {
+     "name": "Benfica MID19",
+     "pos": "MID",
+     "rating": 89
+    },
+    {
+     "name": "Benfica FWD20",
+     "pos": "FWD",
+     "rating": 82
+    },
+    {
+     "name": "Benfica FWD21",
+     "pos": "FWD",
+     "rating": 87
+    },
+    {
+     "name": "Benfica FWD22",
+     "pos": "FWD",
+     "rating": 87
+    },
+    {
+     "name": "Benfica FWD23",
+     "pos": "FWD",
+     "rating": 83
+    },
+    {
+     "name": "Benfica FWD24",
+     "pos": "FWD",
+     "rating": 77
+    },
+    {
+     "name": "Benfica FWD25",
+     "pos": "FWD",
+     "rating": 88
+    }
+   ]
+  }
+ ]
+}
